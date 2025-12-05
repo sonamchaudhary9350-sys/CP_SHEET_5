@@ -1,0 +1,8 @@
+a=list(map(int,input().split()))
+print(len(a))
+print(a[-2 :-5:-1])
+print(a[-2:])
+print(a[-2::])
+print(a[:-2])
+print(a[::-2])
+print(a[::-1])
